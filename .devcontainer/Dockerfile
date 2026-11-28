@@ -9,7 +9,7 @@ RUN install2.r --error --skipinstalled --ncpus -1 \
       tidyverse janitor likert rmarkdown languageserver httpgd remotes quarto effectsize pwr lm.beta renv \
       processx later jsonlite rstudioapi
 
-# The course package from GitHub, pinned to the v0.3.3 tag, with upgrades off as the hub page says.
-# install_github() can fail and still exit 0, so the last line fails the build unless v2v loads at 0.3.3.
-RUN Rscript -e 'options(repos = c(CRAN = "https://p3m.dev/cran/__linux__/noble/2026-10-08")); remotes::install_github("AURA-Lab-SIUE/v2v-r@v0.3.3", upgrade = "never")' \
- && Rscript -e 'library(tidyverse); library(v2v); stopifnot(packageVersion("v2v") == "0.3.3")'
+# The course package from GitHub, pinned to the v0.3.9 tag, with upgrades off as the hub page says.
+# install_github() can fail and still exit 0, so the last line fails the build unless v2v loads at 0.3.9.
+RUN Rscript -e 'options(repos = c(CRAN = "https://p3m.dev/cran/__linux__/noble/2026-10-08")); remotes::install_github("AURA-Lab-SIUE/v2v-r@v0.3.9", upgrade = "never")' \
+ && Rscript -e 'library(tidyverse); library(v2v); stopifnot(packageVersion("v2v") == "0.3.9")'
