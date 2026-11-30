@@ -25,8 +25,8 @@ A sibling template, [mc427-codespace](https://github.com/AURA-Lab-SIUE/mc427-cod
 ## Set it up
 
 **1. Make your copy.** Click **Use this template**, then **Create a new repository**.
-Name it `mc451-workspace` or `mc501-workspace`, and leave it **Public**. Your graded
-submission is the repository URL, so it has to be one anyone can open.
+Name it `mc451-workspace` or `mc501-workspace`, and leave it **Public**, so anyone with
+its link can open it. In MC 451, you turn in that link in Blackboard, for Project Setup.
 
 **2. Clone it into VS Code.** Open the Command Palette (`Ctrl/Cmd+Shift+P`), run
 **Git: Clone**, paste your repository URL, and pick a location you will remember, for
