@@ -54,9 +54,10 @@ Step-by-step walkthrough with screenshots:
   01_Prospectus/      Research design (Chapter 6)
   02_Codebook/        Data dictionary (Chapter 8)
   03_Data/            Notes on your data: sources, sampling, terms (Chapters 10 to 12)
-  04_Drafts/          Drafts and the final White Paper (Chapters 13 to 14)
+  04_Drafts/          Drafts and notes (Chapters 13 to 14)
 04_Resources/       PDFs, images, attachments.
 data/               Your data files: samples, coding sheets, what R saves.
+white-paper/        Your White Paper, added from the White Paper template (Chapter 14).
 _templates/         Reusable starting points for journals and codebooks.
 .vscode/            Shared extensions and settings.
 .devcontainer/      The Codespace route: R and the course package preinstalled on GitHub.
@@ -65,7 +66,13 @@ _templates/         Reusable starting points for journals and codebooks.
 
 `03_Project/` is ordered the way the term is ordered. You will fill it roughly in
 sequence, and by the end it holds the whole trail from your first research question to
-the finished White Paper.
+the drafts of your White Paper.
+
+The White Paper itself is the `white-paper` folder from the White Paper template
+([MC 451](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc451.zip) or
+[MC 501](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc501.zip)). It goes in
+this top folder, next to this `README.md` and the `data` folder, not inside `03_Project`.
+The `README.md` inside the `white-paper` folder walks you through it.
 
 ## Recommended extensions
 
